@@ -1,0 +1,2063 @@
+{
+ "Airchardan": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 45.6,
+  "fluss_px": 11.2,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Dún Cailden": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 54.7,
+  "fluss_px": 11.3,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Scoan": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 16.6,
+  "fluss_px": 9.2,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Dùn Duirn": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 81.1,
+  "fluss_px": 5.4,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Dún Att": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 10.8,
+  "fluss_px": 25.5,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Guvan": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 63.8,
+  "fluss_px": 11.3,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Grianán Aileach": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 13.0,
+  "fluss_px": 13.6,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Carleol": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 26.0,
+  "fluss_px": 7.1,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Clocher": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 106.6,
+  "fluss_px": 12.4,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Cetretha": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 64.4,
+  "fluss_px": 18.0,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Ard Macha": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 70.2,
+  "fluss_px": 13.6,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Druim dá Ethiar": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 37.0,
+  "fluss_px": 13.4,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Poclintun": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 41.1,
+  "fluss_px": 15.8,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Loidis": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 111.6,
+  "fluss_px": 6.0,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Ráth Cruachan": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 78.3,
+  "fluss_px": 19.1,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Cenannas": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 80.1,
+  "fluss_px": 12.0,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Ardach": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 133.0,
+  "fluss_px": 8.1,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen (korrigiert)"
+ },
+ "Mameceaster": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 82.2,
+  "fluss_px": 15.0,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Cluain Mac Nois": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 112.9,
+  "fluss_px": 8.5,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Lindcylne": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 67.9,
+  "fluss_px": 10.8,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Nás": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 62.6,
+  "fluss_px": 13.9,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Ceaster": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 23.3,
+  "fluss_px": 6.1,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Saigher": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 108.4,
+  "fluss_px": 10.8,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Cathair Commáin": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 21.0,
+  "fluss_px": 34.1,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Achadh Bó": {
+  "punkt": "groß",
+  "symbol": "klein",
+  "meer_px": 123.0,
+  "fluss_px": 8.9,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Snotingaham": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 135.1,
+  "fluss_px": 12.0,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Deoraby": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 173.0,
+  "fluss_px": 11.0,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Oswaldestroe": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 69.2,
+  "fluss_px": 16.5,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Staefford": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 138.6,
+  "fluss_px": 12.2,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Scrobbesburg": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 105.7,
+  "fluss_px": 8.1,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen (korrigiert)"
+ },
+ "Mathrafal": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 78.3,
+  "fluss_px": 27.6,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Northwic": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 36.4,
+  "fluss_px": 6.0,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Steanford": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 65.1,
+  "fluss_px": 10.8,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Tamworthige": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 172.4,
+  "fluss_px": 19.0,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Ligeraceaster": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 141.0,
+  "fluss_px": 18.4,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Caisil": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 81.5,
+  "fluss_px": 16.5,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Huntandun": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 94.8,
+  "fluss_px": 7.0,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Waerincwicum": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 132.2,
+  "fluss_px": 5.8,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Northhamtun": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 154.4,
+  "fluss_px": 9.8,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Grantabrycg": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 103.2,
+  "fluss_px": 7.6,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Rendlaesham": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 22.7,
+  "fluss_px": 18.6,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Bedanford": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 127.6,
+  "fluss_px": 9.2,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Hereford": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 61.9,
+  "fluss_px": 18.4,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Lann Cors": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 81.3,
+  "fluss_px": 10.0,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Dinefwr": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 46.1,
+  "fluss_px": 11.4,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Colneceaster": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 14.1,
+  "fluss_px": 6.7,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Gleawceaster": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 33.3,
+  "fluss_px": 13.9,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Sancte Albanes": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 70.8,
+  "fluss_px": 35.4,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Cair Gwent": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 20.0,
+  "fluss_px": 8.6,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Doreceaster": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 139.7,
+  "fluss_px": 6.1,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Ros Ailithir": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 9.1,
+  "fluss_px": 15.2,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen (korrigiert)"
+ },
+ "Cippanhamm": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 68.0,
+  "fluss_px": 11.3,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Bathanceaster": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 47.6,
+  "fluss_px": 4.1,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Cissanbyrig": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 90.0,
+  "fluss_px": 23.1,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Cantwaraburg": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 21.6,
+  "fluss_px": 18.4,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Aethelingaeg": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 25.1,
+  "fluss_px": 11.2,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Wintanceaster": {
+  "punkt": "groß",
+  "symbol": "befestigt",
+  "meer_px": 41.0,
+  "fluss_px": 15.1,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Sceaftesburg": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 57.8,
+  "fluss_px": 12.0,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Laewe": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 17.9,
+  "fluss_px": 5.8,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Liwtune": {
+  "punkt": "groß",
+  "symbol": "mittel",
+  "meer_px": 43.6,
+  "fluss_px": 3.6,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Blascona": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 8.1,
+  "fluss_px": 20.6,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Thursa": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 7.8,
+  "fluss_px": 14.2,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Stornochway": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 7.0,
+  "fluss_px": 11.2,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Torfness": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 4.1,
+  "fluss_px": 16.0,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Tor in Dúine": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 8.9,
+  "fluss_px": 19.3,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Dún Beccán": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 8.5,
+  "fluss_px": 15.6,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Bornais": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 10.8,
+  "fluss_px": 17.5,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Abberdeon": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 11.0,
+  "fluss_px": 8.0,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Dún Foither": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 11.7,
+  "fluss_px": 21.9,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Cenn Rigmonid": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 10.2,
+  "fluss_px": 17.8,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Ioua": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 7.8,
+  "fluss_px": 21.9,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Sreth Belin": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 78.6,
+  "fluss_px": 8.5,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Dynbaer": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 9.1,
+  "fluss_px": 13.9,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Eidenburg": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 18.8,
+  "fluss_px": 9.2,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Alt Clut": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 25.7,
+  "fluss_px": 4.0,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Cell Daltáin": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 4.1,
+  "fluss_px": 8.1,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Bebbanburg": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 10.6,
+  "fluss_px": 17.0,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Dún Aberte": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 2.0,
+  "fluss_px": 12.4,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Dún Sebuirgi": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 7.2,
+  "fluss_px": 12.8,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Din Prys": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 16.0,
+  "fluss_px": 8.6,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Gyruum": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 6.1,
+  "fluss_px": 7.8,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Latharna": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 4.0,
+  "fluss_px": 12.0,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Dún na nGall": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 13.5,
+  "fluss_px": 3.6,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Dún Pátraic": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 13.3,
+  "fluss_px": 18.7,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen (korrigiert)"
+ },
+ "Cell Alaid": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 19.0,
+  "fluss_px": 11.3,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Casteltoun": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 6.3,
+  "fluss_px": 17.5,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Cairlinn": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 1.0,
+  "fluss_px": 11.0,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Eoferwic": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 73.6,
+  "fluss_px": 14.1,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen (korrigiert)"
+ },
+ "Linns": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 8.2,
+  "fluss_px": 14.1,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Otergimele": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 8.0,
+  "fluss_px": 3.0,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Dyflin": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 17.8,
+  "fluss_px": 11.0,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Dugannu": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 10.0,
+  "fluss_px": 3.6,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Aberffro": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 7.6,
+  "fluss_px": 15.0,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Drayton": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 4.0,
+  "fluss_px": 5.0,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "An tinbhear Mor": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 3.6,
+  "fluss_px": 13.6,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Hlymrekr": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 6.3,
+  "fluss_px": 14.0,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Earmutha": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 5.8,
+  "fluss_px": 6.7,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Veisafjordr": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 22.4,
+  "fluss_px": 12.1,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Vedrafjordr": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 15.8,
+  "fluss_px": 15.7,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Aberteifi": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 8.1,
+  "fluss_px": 11.4,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Inis Faithlenn": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 17.5,
+  "fluss_px": 12.6,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Gipeswic": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 15.0,
+  "fluss_px": 18.0,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Ard Mór": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 5.4,
+  "fluss_px": 12.2,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Menevia": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 8.5,
+  "fluss_px": 7.1,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Corcach": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 15.0,
+  "fluss_px": 9.2,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Maeldune": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 21.1,
+  "fluss_px": 5.8,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Lunden": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 13.9,
+  "fluss_px": 11.3,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Rofeceaster": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 19.0,
+  "fluss_px": 7.0,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Lann Ildut": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 3.2,
+  "fluss_px": 12.5,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Waecet": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 10.2,
+  "fluss_px": 22.4,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Dofere": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 5.0,
+  "fluss_px": 12.2,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Suthhamtun": {
+  "punkt": "Hafen",
+  "symbol": "mittel",
+  "meer_px": 17.7,
+  "fluss_px": 8.9,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Haestingas": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 9.5,
+  "fluss_px": 15.0,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Seolesigge": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 9.2,
+  "fluss_px": 18.0,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Exanceaster": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 20.1,
+  "fluss_px": 11.7,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen (korrigiert)"
+ },
+ "Werham": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 8.0,
+  "fluss_px": 13.6,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Tintagol": {
+  "punkt": "Hafen",
+  "symbol": "befestigt",
+  "meer_px": 12.6,
+  "fluss_px": 20.0,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Latharn": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 5.7,
+  "fluss_px": 9.0,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Ros Cuissine": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 9.8,
+  "fluss_px": 31.3,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Forais": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 20.0,
+  "fluss_px": 9.8,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Ros Maircind": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 5.7,
+  "fluss_px": 17.5,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Déar": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 32.0,
+  "fluss_px": 27.7,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Inber Nise": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 12.6,
+  "fluss_px": 12.6,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Aporcrosan": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 6.1,
+  "fluss_px": 33.7,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Rinnin": {
+  "punkt": "gewöhnlich",
+  "symbol": "mittel",
+  "meer_px": 64.8,
+  "fluss_px": 38.1,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Dún Nechtain": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 76.9,
+  "fluss_px": 6.4,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Brechin": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 24.2,
+  "fluss_px": 38.1,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Dùn Eachainn": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 17.0,
+  "fluss_px": 38.6,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen (korrigiert)"
+ },
+ "Dún Ollaig": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 7.0,
+  "fluss_px": 21.8,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Sconnin": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 2.0,
+  "fluss_px": 33.1,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Dún Blann": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 85.6,
+  "fluss_px": 11.4,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Aebburcurnig": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 51.8,
+  "fluss_px": 11.0,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Coldingaham": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 16.4,
+  "fluss_px": 19.2,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Mailros": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 76.5,
+  "fluss_px": 12.5,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Dùn Dómnaill": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 14.3,
+  "fluss_px": 14.2,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Rucestr": {
+  "punkt": "gewöhnlich",
+  "symbol": "mittel",
+  "meer_px": 80.2,
+  "fluss_px": 26.0,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Hagustaldes": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 78.6,
+  "fluss_px": 12.8,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Ráth Luraig": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 60.1,
+  "fluss_px": 18.4,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Coinnire": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 44.8,
+  "fluss_px": 8.1,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen (korrigiert)"
+ },
+ "Dunholm": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 21.9,
+  "fluss_px": 3.6,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Hwitan Aerne": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 10.6,
+  "fluss_px": 18.0,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Ard Sratha": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 62.2,
+  "fluss_px": 13.5,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Dacor": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 64.0,
+  "fluss_px": 18.0,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Alclyt": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 53.7,
+  "fluss_px": 6.4,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Moige Bile": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 19.0,
+  "fluss_px": 2.2,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Cherchebi": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 25.6,
+  "fluss_px": 25.5,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Inis Pátraic": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 8.5,
+  "fluss_px": 43.7,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Heslerton": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 28.2,
+  "fluss_px": 1.0,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Cluain Eoais": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 107.7,
+  "fluss_px": 21.0,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Hripum": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 99.3,
+  "fluss_px": 11.0,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Lonceaster": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 8.2,
+  "fluss_px": 5.8,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Cell Mór": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 102.6,
+  "fluss_px": 17.5,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Beoferlic": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 18.0,
+  "fluss_px": 3.2,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Balla": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 56.3,
+  "fluss_px": 9.9,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Cnódba": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 30.4,
+  "fluss_px": 2.2,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Flichesburg": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 23.0,
+  "fluss_px": 5.8,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Doneceaster": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 80.8,
+  "fluss_px": 2.0,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Na Sceiri": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 2.2,
+  "fluss_px": 32.0,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Tuaim": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 42.1,
+  "fluss_px": 2.0,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Loch Gabhair": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 39.1,
+  "fluss_px": 17.3,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Cluain Iraird": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 100.0,
+  "fluss_px": 6.4,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Lude": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 29.5,
+  "fluss_px": 13.4,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen (korrigiert)"
+ },
+ "Tureceseig": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 70.5,
+  "fluss_px": 1.4,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Dor": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 138.1,
+  "fluss_px": 6.7,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Rudglann": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 16.8,
+  "fluss_px": 3.2,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Loch Raich": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 42.8,
+  "fluss_px": 15.0,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Cair Segeint": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 6.3,
+  "fluss_px": 10.3,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Wyrcesuuyrthe": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 163.4,
+  "fluss_px": 23.9,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Gleann dá Loch": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 26.0,
+  "fluss_px": 42.7,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Stoc": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 111.9,
+  "fluss_px": 8.5,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Tuam Gréine": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 27.2,
+  "fluss_px": 22.0,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Cluain Mór": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 53.7,
+  "fluss_px": 11.7,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Aelmham": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 46.3,
+  "fluss_px": 14.0,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Licetfelda": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 172.0,
+  "fluss_px": 10.8,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen (korrigiert)"
+ },
+ "Cell Cainning": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 66.1,
+  "fluss_px": 1.0,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Inis Cathaigh": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 2.0,
+  "fluss_px": 13.4,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Ferna": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 32.4,
+  "fluss_px": 1.0,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Brug": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 135.2,
+  "fluss_px": 27.6,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Lann Idloes": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 62.3,
+  "fluss_px": 15.3,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Imblech Ibair": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 50.2,
+  "fluss_px": 34.0,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Lann Padarn": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 7.1,
+  "fluss_px": 54.7,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Elig": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 72.1,
+  "fluss_px": 1.0,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Ros": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 25.5,
+  "fluss_px": 5.7,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Theodford": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 85.6,
+  "fluss_px": 8.1,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Rocheberie": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 168.4,
+  "fluss_px": 2.2,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Druim Collachair": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 55.4,
+  "fluss_px": 35.3,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Ard Fert": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 13.3,
+  "fluss_px": 9.5,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Domuc": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 7.6,
+  "fluss_px": 14.8,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Cell maic Áeda": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 4.1,
+  "fluss_px": 4.5,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Sancte Eadmundes": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 73.5,
+  "fluss_px": 21.2,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Lann Afan": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 79.8,
+  "fluss_px": 2.0,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Wigraceaster": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 81.7,
+  "fluss_px": 6.4,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Lann Dewi": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 37.2,
+  "fluss_px": 27.6,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Lis Mór": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 31.1,
+  "fluss_px": 7.2,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Eofesham": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 87.0,
+  "fluss_px": 6.1,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Buccingahamm": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 152.8,
+  "fluss_px": 8.5,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Wigingamere": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 83.2,
+  "fluss_px": 12.2,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Cluain": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 13.0,
+  "fluss_px": 26.1,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Cair Mirddin": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 12.0,
+  "fluss_px": 4.1,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Haverfordia": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 22.0,
+  "fluss_px": 3.0,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Herutford": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 62.0,
+  "fluss_px": 27.3,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Cathair Domnaill": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 8.5,
+  "fluss_px": 36.9,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Oxnaforda": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 136.0,
+  "fluss_px": 20.0,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Cirenceaster": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 69.5,
+  "fluss_px": 8.1,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Celmeresfort": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 35.7,
+  "fluss_px": 6.7,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Nedd": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 13.0,
+  "fluss_px": 28.8,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Tilaburg": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 4.5,
+  "fluss_px": 6.1,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Dinas Powis": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 4.5,
+  "fluss_px": 1.0,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Tanet": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 6.3,
+  "fluss_px": 9.1,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Ebbesham": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 55.9,
+  "fluss_px": 5.8,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Basengas": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 79.3,
+  "fluss_px": 23.4,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Axanbrycg": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 14.3,
+  "fluss_px": 2.0,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Ethandun": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 84.0,
+  "fluss_px": 13.9,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Guldeford": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 77.2,
+  "fluss_px": 27.3,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Glastingburi": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 35.4,
+  "fluss_px": 7.0,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen (korrigiert)"
+ },
+ "Wiltun": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 65.0,
+  "fluss_px": 6.7,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Stutfall": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 3.0,
+  "fluss_px": 7.2,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Scireburnan": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 58.1,
+  "fluss_px": 20.1,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Middeherst": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 30.0,
+  "fluss_px": 30.0,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Staeningum": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 10.0,
+  "fluss_px": 20.2,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Porteceaster": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 7.8,
+  "fluss_px": 29.7,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Cridiatune": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 45.3,
+  "fluss_px": 9.1,
+  "kueste": 0,
+  "fluss": 1,
+  "zuordnung": "OCR"
+ },
+ "Pefenesea": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 5.0,
+  "fluss_px": 12.2,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "OCR"
+ },
+ "Brideport": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 6.3,
+  "fluss_px": 18.9,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Wiht": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 16.1,
+  "fluss_px": 40.5,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Bodmine": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 23.0,
+  "fluss_px": 13.0,
+  "kueste": 0,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Totanaes": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 11.4,
+  "fluss_px": 4.1,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ },
+ "Sancte Germanes": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 6.1,
+  "fluss_px": 20.4,
+  "kueste": 1,
+  "fluss": 0,
+  "zuordnung": "gelesen"
+ },
+ "Sancte Ye": {
+  "punkt": "gewöhnlich",
+  "symbol": "klein",
+  "meer_px": 6.1,
+  "fluss_px": 6.3,
+  "kueste": 1,
+  "fluss": 1,
+  "zuordnung": "gelesen"
+ }
+}
