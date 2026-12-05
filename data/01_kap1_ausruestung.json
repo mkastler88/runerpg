@@ -73,6 +73,11 @@
      "name": "Verfügbarkeit",
      "value": "",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "0",
+     "type_id": 6
     }
    ]
   },
@@ -104,6 +109,11 @@
      "name": "Verfügbarkeit",
      "value": "",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "0",
+     "type_id": 6
     }
    ]
   },
@@ -118,7 +128,7 @@
     "tag.waffe",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>-4</td><td>+0</td><td>+4</td><td>Spezial</td><td>2</td><td>{{ref:ab.raufen}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Barb-net</p><p><strong>Sonderregel:</strong> Bei einem Treffer umschlingt das Widerhakennetz das Ziel und bleibt an ihm hängen. Das Ziel erleidet <strong>20 Schaden bei jeder Aktion</strong>. Es kann sich befreien, indem es <strong>Stärke gegen eine Schwierigkeit von 6 + Differenz</strong> würfelt (Differenz = ATK-Wert des Angreifers + Wurf minus eigener DFN-Wert + Wurf). Jeder Befreiungsversuch zählt als Aktion und verursacht den Schaden.</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>-4</td><td>+0</td><td>+4</td><td>Spezial</td><td>2</td><td>{{ref:ab.raufen}}</td><td>selten</td><td>10</td></tr></table><p><strong>Originalname:</strong> Barb-net</p><p><strong>Sonderregel:</strong> Bei einem Treffer umschlingt das Widerhakennetz das Ziel und bleibt an ihm hängen. Das Ziel erleidet <strong>20 Schaden bei jeder Aktion</strong>. Es kann sich befreien, indem es <strong>Stärke gegen eine Schwierigkeit von 6 + Differenz</strong> würfelt (Differenz = ATK-Wert des Angreifers + Wurf minus eigener DFN-Wert + Wurf). Jeder Befreiungsversuch zählt als Aktion und verursacht den Schaden.</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -164,6 +174,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "10",
+     "type_id": 6
     }
    ]
   },
@@ -178,7 +193,7 @@
     "tag.waffe",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+5</td><td>+6</td><td>+1</td><td>+8</td><td>1,5</td><td>{{ref:ab.stangenwaffe}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Billhook</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+5</td><td>+6</td><td>+1</td><td>+8</td><td>1,5</td><td>{{ref:ab.stangenwaffe}}</td><td>selten</td><td>8</td></tr></table><p><strong>Originalname:</strong> Billhook</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -224,6 +239,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "8",
+     "type_id": 6
     }
    ]
   },
@@ -237,7 +257,7 @@
     "tag.kap1",
     "tag.waffe"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+2</td><td>+2</td><td>+3</td><td>+1</td><td>–</td><td>{{ref:ab.raufen}}</td><td>–</td></tr></table><p><strong>Originalname:</strong> Chair</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+2</td><td>+2</td><td>+3</td><td>+1</td><td>–</td><td>{{ref:ab.raufen}}</td><td>–</td><td>–</td></tr></table><p><strong>Originalname:</strong> Chair</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -298,7 +318,7 @@
     "tag.fernkampf",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>-1</td><td>+1</td><td>–</td><td>+8</td><td>0,5</td><td>{{ref:ab.bogen}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Composite Bow</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>-1</td><td>+1</td><td>–</td><td>+8</td><td>0,5</td><td>{{ref:ab.bogen}}</td><td>selten</td><td>80</td></tr></table><p><strong>Originalname:</strong> Composite Bow</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -344,6 +364,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "80",
+     "type_id": 6
     }
    ]
   },
@@ -358,7 +383,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+2</td><td>+1</td><td>+2</td><td>+3</td><td>0,25</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Dagger</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+2</td><td>+1</td><td>+2</td><td>+3</td><td>0,25</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td><td>4</td></tr></table><p><strong>Originalname:</strong> Dagger</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -404,6 +429,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "4",
+     "type_id": 6
     }
    ]
   },
@@ -418,7 +448,7 @@
     "tag.waffe",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+6</td><td>+5</td><td>+7</td><td>+12</td><td>3</td><td>{{ref:ab.grosswaffe}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Double-bladed Axe</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+6</td><td>+5</td><td>+7</td><td>+12</td><td>3</td><td>{{ref:ab.grosswaffe}}</td><td>selten</td><td>30</td></tr></table><p><strong>Originalname:</strong> Double-bladed Axe</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -464,6 +494,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "30",
+     "type_id": 6
     }
    ]
   },
@@ -478,7 +513,7 @@
     "tag.waffe",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+8</td><td>+7</td><td>+8</td><td>+14</td><td>4</td><td>{{ref:ab.grosswaffe}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Dwarven Battle Axe</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+8</td><td>+7</td><td>+8</td><td>+14</td><td>4</td><td>{{ref:ab.grosswaffe}}</td><td>selten</td><td>80</td></tr></table><p><strong>Originalname:</strong> Dwarven Battle Axe</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -524,6 +559,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "80",
+     "type_id": 6
     }
    ]
   },
@@ -538,7 +578,7 @@
     "tag.waffe",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+8</td><td>+8</td><td>+10</td><td>+14</td><td>3</td><td>{{ref:ab.grosswaffe}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Dwarven Battle Hammer</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+8</td><td>+8</td><td>+10</td><td>+14</td><td>3</td><td>{{ref:ab.grosswaffe}}</td><td>selten</td><td>120</td></tr></table><p><strong>Originalname:</strong> Dwarven Battle Hammer</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -584,6 +624,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "120",
+     "type_id": 6
     }
    ]
   },
@@ -598,7 +643,7 @@
     "tag.waffe",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+8</td><td>+6</td><td>+10</td><td>+12</td><td>1</td><td>{{ref:ab.grosswaffe}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Dwarven Battle Sword</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+8</td><td>+6</td><td>+10</td><td>+12</td><td>1</td><td>{{ref:ab.grosswaffe}}</td><td>selten</td><td>120</td></tr></table><p><strong>Originalname:</strong> Dwarven Battle Sword</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -644,6 +689,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "120",
+     "type_id": 6
     }
    ]
   },
@@ -658,7 +708,7 @@
     "tag.waffe",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+6</td><td>+6</td><td>+8</td><td>+10</td><td>2</td><td>{{ref:ab.grosswaffe}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Dwarven Work Hammer</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+6</td><td>+6</td><td>+8</td><td>+10</td><td>2</td><td>{{ref:ab.grosswaffe}}</td><td>selten</td><td>50</td></tr></table><p><strong>Originalname:</strong> Dwarven Work Hammer</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -704,6 +754,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "50",
+     "type_id": 6
     }
    ]
   },
@@ -718,7 +773,7 @@
     "tag.waffe",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+6</td><td>+4</td><td>+6</td><td>+8</td><td>1</td><td>{{ref:ab.grosswaffe}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Dwarven Work Sword</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+6</td><td>+4</td><td>+6</td><td>+8</td><td>1</td><td>{{ref:ab.grosswaffe}}</td><td>selten</td><td>40</td></tr></table><p><strong>Originalname:</strong> Dwarven Work Sword</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -764,6 +819,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "40",
+     "type_id": 6
     }
    ]
   },
@@ -777,7 +837,7 @@
     "tag.kap1",
     "tag.waffe"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+1</td><td>+0</td><td>+0</td><td>+0</td><td>–</td><td>{{ref:ab.raufen}}</td><td>–</td></tr></table><p><strong>Originalname:</strong> Fist/Kick</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+1</td><td>+0</td><td>+0</td><td>+0</td><td>–</td><td>{{ref:ab.raufen}}</td><td>–</td><td>–</td></tr></table><p><strong>Originalname:</strong> Fist/Kick</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -836,7 +896,7 @@
     "tag.kap1",
     "tag.waffe"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>-1</td><td>+0</td><td>+0</td><td>+2</td><td>0,25</td><td>{{ref:ab.raufen}}</td><td>–</td></tr></table><p><strong>Originalname:</strong> Flagon</p><p><em>Hinweis:</em> Wer einen Humpen eigens mit sich herumträgt, um den Schaden beim Raufen zu erhöhen, macht sich zum Gespött. Er ist für improvisierte Schlägereien am Trinktisch zwischen (halbwegs) befreundeten Wikingern aufgeführt.</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>-1</td><td>+0</td><td>+0</td><td>+2</td><td>0,25</td><td>{{ref:ab.raufen}}</td><td>–</td><td>–</td></tr></table><p><strong>Originalname:</strong> Flagon</p><p><em>Hinweis:</em> Wer einen Humpen eigens mit sich herumträgt, um den Schaden beim Raufen zu erhöhen, macht sich zum Gespött. Er ist für improvisierte Schlägereien am Trinktisch zwischen (halbwegs) befreundeten Wikingern aufgeführt.</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -896,7 +956,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+2</td><td>+7</td><td>+1</td><td>+7</td><td>0,5</td><td>{{ref:ab.kettenwaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Flail (2 handed)</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+2</td><td>+7</td><td>+1</td><td>+7</td><td>0,5</td><td>{{ref:ab.kettenwaffe}}</td><td>gewöhnlich</td><td>10</td></tr></table><p><strong>Originalname:</strong> Flail (2 handed)</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -942,6 +1002,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "10",
+     "type_id": 6
     }
    ]
   },
@@ -956,7 +1021,7 @@
     "tag.waffe",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+4</td><td>+4</td><td>+3</td><td>+7</td><td>0,5</td><td>{{ref:ab.einzelwaffe}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Four-bladed Mace</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+4</td><td>+4</td><td>+3</td><td>+7</td><td>0,5</td><td>{{ref:ab.einzelwaffe}}</td><td>selten</td><td>30</td></tr></table><p><strong>Originalname:</strong> Four-bladed Mace</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -1002,6 +1067,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "30",
+     "type_id": 6
     }
    ]
   },
@@ -1016,7 +1086,7 @@
     "tag.waffe",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+1</td><td>+0</td><td>+1</td><td>+1</td><td>0,25</td><td>{{ref:ab.raufen}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Gauntlet</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+1</td><td>+0</td><td>+1</td><td>+1</td><td>0,25</td><td>{{ref:ab.raufen}}</td><td>selten</td><td>20</td></tr></table><p><strong>Originalname:</strong> Gauntlet</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -1062,6 +1132,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "20",
+     "type_id": 6
     }
    ]
   },
@@ -1076,7 +1151,7 @@
     "tag.waffe",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+4</td><td>+2</td><td>+2</td><td>+7</td><td>1</td><td>{{ref:ab.einzelwaffe}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Goblin Axe</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+4</td><td>+2</td><td>+2</td><td>+7</td><td>1</td><td>{{ref:ab.einzelwaffe}}</td><td>selten</td><td>8</td></tr></table><p><strong>Originalname:</strong> Goblin Axe</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -1122,6 +1197,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "8",
+     "type_id": 6
     }
    ]
   },
@@ -1136,7 +1216,7 @@
     "tag.waffe",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+3</td><td>+2</td><td>+3</td><td>+6</td><td>0,5</td><td>{{ref:ab.einzelwaffe}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Goblin Spike Club</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+3</td><td>+2</td><td>+3</td><td>+6</td><td>0,5</td><td>{{ref:ab.einzelwaffe}}</td><td>selten</td><td>4</td></tr></table><p><strong>Originalname:</strong> Goblin Spike Club</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -1182,6 +1262,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "4",
+     "type_id": 6
     }
    ]
   },
@@ -1196,7 +1281,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+3</td><td>+1</td><td>+2</td><td>+6</td><td>0,5</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Hand Axe</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+3</td><td>+1</td><td>+2</td><td>+6</td><td>0,5</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td><td>8</td></tr></table><p><strong>Originalname:</strong> Hand Axe</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -1242,6 +1327,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "8",
+     "type_id": 6
     }
    ]
   },
@@ -1257,7 +1347,7 @@
     "tag.fernkampf",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>-10</td><td>+2</td><td>–</td><td>+14</td><td>1</td><td>{{ref:ab.bogen}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Heavy Crossbow</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>-10</td><td>+2</td><td>–</td><td>+14</td><td>1</td><td>{{ref:ab.bogen}}</td><td>selten</td><td>120</td></tr></table><p><strong>Originalname:</strong> Heavy Crossbow</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -1303,6 +1393,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "120",
+     "type_id": 6
     }
    ]
   },
@@ -1318,7 +1413,7 @@
     "tag.fernkampf",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>-6</td><td>+2</td><td>–</td><td>+12</td><td>0,5</td><td>{{ref:ab.bogen}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Light Crossbow</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>-6</td><td>+2</td><td>–</td><td>+12</td><td>0,5</td><td>{{ref:ab.bogen}}</td><td>selten</td><td>60</td></tr></table><p><strong>Originalname:</strong> Light Crossbow</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -1364,6 +1459,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "60",
+     "type_id": 6
     }
    ]
   },
@@ -1379,7 +1479,7 @@
     "tag.fernkampf",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>-1</td><td>+1</td><td>–</td><td>+10</td><td>1</td><td>{{ref:ab.bogen}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Long Bow</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>-1</td><td>+1</td><td>–</td><td>+10</td><td>1</td><td>{{ref:ab.bogen}}</td><td>selten</td><td>30</td></tr></table><p><strong>Originalname:</strong> Long Bow</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -1425,6 +1525,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "30",
+     "type_id": 6
     }
    ]
   },
@@ -1439,7 +1544,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+3</td><td>+2</td><td>+3</td><td>+5</td><td>0,5</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Mace</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+3</td><td>+2</td><td>+3</td><td>+5</td><td>0,5</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td><td>10</td></tr></table><p><strong>Originalname:</strong> Mace</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -1485,6 +1590,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "10",
+     "type_id": 6
     }
    ]
   },
@@ -1499,7 +1609,7 @@
     "tag.waffe",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+1</td><td>+5</td><td>+0</td><td>+8</td><td>0,5</td><td>{{ref:ab.kettenwaffe}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Morningstar (2 handed)</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+1</td><td>+5</td><td>+0</td><td>+8</td><td>0,5</td><td>{{ref:ab.kettenwaffe}}</td><td>selten</td><td>20</td></tr></table><p><strong>Originalname:</strong> Morningstar (2 handed)</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -1545,6 +1655,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "20",
+     "type_id": 6
     }
    ]
   },
@@ -1559,7 +1674,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+0</td><td>+4</td><td>+2</td><td>+0</td><td>0,5</td><td>{{ref:ab.kettenwaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Net</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+0</td><td>+4</td><td>+2</td><td>+0</td><td>0,5</td><td>{{ref:ab.kettenwaffe}}</td><td>gewöhnlich</td><td>4</td></tr></table><p><strong>Originalname:</strong> Net</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -1605,6 +1720,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "4",
+     "type_id": 6
     }
    ]
   },
@@ -1619,7 +1739,7 @@
     "tag.waffe",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+6</td><td>+4</td><td>+1</td><td>+6</td><td>1,5</td><td>{{ref:ab.stangenwaffe}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Pike</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+6</td><td>+4</td><td>+1</td><td>+6</td><td>1,5</td><td>{{ref:ab.stangenwaffe}}</td><td>selten</td><td>7</td></tr></table><p><strong>Originalname:</strong> Pike</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -1665,6 +1785,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "7",
+     "type_id": 6
     }
    ]
   },
@@ -1679,7 +1804,7 @@
     "tag.waffe",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+6</td><td>+3</td><td>+5</td><td>+9</td><td>1,5</td><td>{{ref:ab.grosswaffe}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Polearm</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+6</td><td>+3</td><td>+5</td><td>+9</td><td>1,5</td><td>{{ref:ab.grosswaffe}}</td><td>selten</td><td>15</td></tr></table><p><strong>Originalname:</strong> Polearm</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -1725,6 +1850,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "15",
+     "type_id": 6
     }
    ]
   },
@@ -1739,7 +1869,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+1</td><td>+0</td><td>+1</td><td>+2</td><td>0,15</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Puny Knife</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+1</td><td>+0</td><td>+1</td><td>+2</td><td>0,15</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td><td>1</td></tr></table><p><strong>Originalname:</strong> Puny Knife</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -1785,6 +1915,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "1",
+     "type_id": 6
     }
    ]
   },
@@ -1799,7 +1934,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+6</td><td>+4</td><td>+8</td><td>+3</td><td>1</td><td>{{ref:ab.grosswaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Quarterstaff</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+6</td><td>+4</td><td>+8</td><td>+3</td><td>1</td><td>{{ref:ab.grosswaffe}}</td><td>gewöhnlich</td><td>2</td></tr></table><p><strong>Originalname:</strong> Quarterstaff</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -1845,6 +1980,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "2",
+     "type_id": 6
     }
    ]
   },
@@ -1859,7 +1999,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+4</td><td>+0</td><td>–</td><td>+2</td><td>0</td><td>{{ref:ab.wurfwaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Rock</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+4</td><td>+0</td><td>–</td><td>+2</td><td>0</td><td>{{ref:ab.wurfwaffe}}</td><td>gewöhnlich</td><td>0</td></tr></table><p><strong>Originalname:</strong> Rock</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -1905,6 +2045,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "0",
+     "type_id": 6
     }
    ]
   },
@@ -1919,7 +2064,7 @@
     "tag.waffe",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+3</td><td>+1</td><td>+4</td><td>+4</td><td>0,5</td><td>{{ref:ab.einzelwaffe}}</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Roman Sword</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+3</td><td>+1</td><td>+4</td><td>+4</td><td>0,5</td><td>{{ref:ab.einzelwaffe}}</td><td>selten</td><td>40</td></tr></table><p><strong>Originalname:</strong> Roman Sword</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -1965,6 +2110,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "40",
+     "type_id": 6
     }
    ]
   },
@@ -1979,7 +2129,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+1</td><td>+0</td><td>+1</td><td>+2</td><td>0,15</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Sap</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+1</td><td>+0</td><td>+1</td><td>+2</td><td>0,15</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td><td>2</td></tr></table><p><strong>Originalname:</strong> Sap</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -2025,6 +2175,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "2",
+     "type_id": 6
     }
    ]
   },
@@ -2038,7 +2193,7 @@
     "tag.kap1",
     "tag.waffe"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+1</td><td>+1</td><td>+1</td><td>+1</td><td>–</td><td>{{ref:ab.grosswaffe}}</td><td>siehe Kapitel 2 (Original S. 52)</td></tr></table><p><strong>Originalname:</strong> Severed Arm</p><p>Siehe die Regeln in Kapitel 2 (Original S. 52).</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+1</td><td>+1</td><td>+1</td><td>+1</td><td>–</td><td>{{ref:ab.grosswaffe}}</td><td>siehe Kapitel 2 (Original S. 52)</td><td>–</td></tr></table><p><strong>Originalname:</strong> Severed Arm</p><p>Siehe die Regeln in Kapitel 2 (Original S. 52).</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -2099,7 +2254,7 @@
     "tag.fernkampf",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+0</td><td>+0</td><td>–</td><td>+6</td><td>0,5</td><td>{{ref:ab.bogen}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Short Bow</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+0</td><td>+0</td><td>–</td><td>+6</td><td>0,5</td><td>{{ref:ab.bogen}}</td><td>gewöhnlich</td><td>10</td></tr></table><p><strong>Originalname:</strong> Short Bow</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -2145,6 +2300,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "10",
+     "type_id": 6
     }
    ]
   },
@@ -2159,7 +2319,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+5</td><td>+1</td><td>+2</td><td>+3</td><td>0,5</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Shortspear</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+5</td><td>+1</td><td>+2</td><td>+3</td><td>0,5</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td><td>3</td></tr></table><p><strong>Originalname:</strong> Shortspear</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -2205,6 +2365,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "3",
+     "type_id": 6
     }
    ]
   },
@@ -2219,7 +2384,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+4</td><td>+2</td><td>+3</td><td>+3</td><td>0,5</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Shortsword</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+4</td><td>+2</td><td>+3</td><td>+3</td><td>0,5</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td><td>30</td></tr></table><p><strong>Originalname:</strong> Shortsword</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -2265,6 +2430,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "30",
+     "type_id": 6
     }
    ]
   },
@@ -2279,7 +2449,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+6</td><td>+5</td><td>+6</td><td>+5</td><td>0,75</td><td>{{ref:ab.zweiwaffen}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Shortsword + Dagger</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+6</td><td>+5</td><td>+6</td><td>+5</td><td>0,75</td><td>{{ref:ab.zweiwaffen}}</td><td>gewöhnlich</td><td>34</td></tr></table><p><strong>Originalname:</strong> Shortsword + Dagger</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -2325,6 +2495,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "34",
+     "type_id": 6
     }
    ]
   },
@@ -2339,7 +2514,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+2</td><td>+2</td><td>–</td><td>+3</td><td>0,1</td><td>{{ref:ab.wurfwaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Sling</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+2</td><td>+2</td><td>–</td><td>+3</td><td>0,1</td><td>{{ref:ab.wurfwaffe}}</td><td>gewöhnlich</td><td>2</td></tr></table><p><strong>Originalname:</strong> Sling</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -2385,6 +2560,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "2",
+     "type_id": 6
     }
    ]
   },
@@ -2399,7 +2579,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+0</td><td>+2</td><td>+0</td><td>+6</td><td>1</td><td>{{ref:ab.wurfwaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Spear (thrown)</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+0</td><td>+2</td><td>+0</td><td>+6</td><td>1</td><td>{{ref:ab.wurfwaffe}}</td><td>gewöhnlich</td><td>5</td></tr></table><p><strong>Originalname:</strong> Spear (thrown)</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -2445,6 +2625,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "5",
+     "type_id": 6
     }
    ]
   },
@@ -2459,7 +2644,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+5</td><td>+6</td><td>+4</td><td>+6</td><td>1</td><td>{{ref:ab.stangenwaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Spear/Lance</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+5</td><td>+6</td><td>+4</td><td>+6</td><td>1</td><td>{{ref:ab.stangenwaffe}}</td><td>gewöhnlich</td><td>5</td></tr></table><p><strong>Originalname:</strong> Spear/Lance</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -2505,6 +2690,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "5",
+     "type_id": 6
     }
    ]
   },
@@ -2519,7 +2709,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+1</td><td>+1</td><td>+0</td><td>+4</td><td>0,5</td><td>{{ref:ab.wurfwaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Throwing Axe</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+1</td><td>+1</td><td>+0</td><td>+4</td><td>0,5</td><td>{{ref:ab.wurfwaffe}}</td><td>gewöhnlich</td><td>6</td></tr></table><p><strong>Originalname:</strong> Throwing Axe</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -2565,6 +2755,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "6",
+     "type_id": 6
     }
    ]
   },
@@ -2579,7 +2774,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+1</td><td>+1</td><td>–</td><td>+3</td><td>0,2</td><td>{{ref:ab.wurfwaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Throwing Knife</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+1</td><td>+1</td><td>–</td><td>+3</td><td>0,2</td><td>{{ref:ab.wurfwaffe}}</td><td>gewöhnlich</td><td>2</td></tr></table><p><strong>Originalname:</strong> Throwing Knife</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -2625,6 +2820,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "2",
+     "type_id": 6
     }
    ]
   },
@@ -2639,7 +2839,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+4</td><td>+5</td><td>+3</td><td>+7</td><td>1</td><td>{{ref:ab.zweiwaffen}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Two Hand Axes</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+4</td><td>+5</td><td>+3</td><td>+7</td><td>1</td><td>{{ref:ab.zweiwaffen}}</td><td>gewöhnlich</td><td>16</td></tr></table><p><strong>Originalname:</strong> Two Hand Axes</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -2685,6 +2885,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "16",
+     "type_id": 6
     }
    ]
   },
@@ -2699,7 +2904,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+6</td><td>+3</td><td>+5</td><td>+7</td><td>1</td><td>{{ref:ab.zweiwaffen}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Two Short Swords</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+6</td><td>+3</td><td>+5</td><td>+7</td><td>1</td><td>{{ref:ab.zweiwaffen}}</td><td>gewöhnlich</td><td>60</td></tr></table><p><strong>Originalname:</strong> Two Short Swords</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -2745,6 +2950,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "60",
+     "type_id": 6
     }
    ]
   },
@@ -2759,7 +2969,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+5</td><td>+3</td><td>+4</td><td>+10</td><td>1,5</td><td>{{ref:ab.grosswaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Viking Axe</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+5</td><td>+3</td><td>+4</td><td>+10</td><td>1,5</td><td>{{ref:ab.grosswaffe}}</td><td>gewöhnlich</td><td>15</td></tr></table><p><strong>Originalname:</strong> Viking Axe</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -2805,6 +3015,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "15",
+     "type_id": 6
     }
    ]
   },
@@ -2819,7 +3034,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+5</td><td>+3</td><td>+4</td><td>+6</td><td>1</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Viking Broadsword</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+5</td><td>+3</td><td>+4</td><td>+6</td><td>1</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td><td>50</td></tr></table><p><strong>Originalname:</strong> Viking Broadsword</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -2865,6 +3080,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "50",
+     "type_id": 6
     }
    ]
   },
@@ -2879,7 +3099,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+5</td><td>+2</td><td>+5</td><td>+10</td><td>1,5</td><td>{{ref:ab.grosswaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> War Maul</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+5</td><td>+2</td><td>+5</td><td>+10</td><td>1,5</td><td>{{ref:ab.grosswaffe}}</td><td>gewöhnlich</td><td>15</td></tr></table><p><strong>Originalname:</strong> War Maul</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -2925,6 +3145,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "15",
+     "type_id": 6
     }
    ]
   },
@@ -2939,7 +3164,7 @@
     "tag.waffe",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+0</td><td>+6</td><td>+0</td><td>+2</td><td>0,5</td><td>{{ref:ab.kettenwaffe}}</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Whip</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+0</td><td>+6</td><td>+0</td><td>+2</td><td>0,5</td><td>{{ref:ab.kettenwaffe}}</td><td>gewöhnlich</td><td>3</td></tr></table><p><strong>Originalname:</strong> Whip</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 31–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -2985,6 +3210,11 @@
      "name": "Seite (Original)",
      "value": "34–35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "3",
+     "type_id": 6
     }
    ]
   },
@@ -2999,7 +3229,7 @@
     "tag.ruestung",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>Schutz</th><th>INIT</th><th>Last</th><th>Verfügbarkeit</th></tr><tr><td>1</td><td>0</td><td>1,0</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Quilted/Fur</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 32–35.</em></p>",
+   "entry": "<table><tr><th>Schutz</th><th>INIT</th><th>Last</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>1</td><td>0</td><td>1,0</td><td>gewöhnlich</td><td>6</td></tr></table><p><strong>Originalname:</strong> Quilted/Fur</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 32–35.</em></p>",
    "properties": [
     {
      "name": "Schutz",
@@ -3030,6 +3260,11 @@
      "name": "Seite (Original)",
      "value": "35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "6",
+     "type_id": 6
     }
    ]
   },
@@ -3044,7 +3279,7 @@
     "tag.ruestung",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>Schutz</th><th>INIT</th><th>Last</th><th>Verfügbarkeit</th></tr><tr><td>3</td><td>-1</td><td>1,5</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Heavy Leather</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 32–35.</em></p>",
+   "entry": "<table><tr><th>Schutz</th><th>INIT</th><th>Last</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>3</td><td>-1</td><td>1,5</td><td>gewöhnlich</td><td>20</td></tr></table><p><strong>Originalname:</strong> Heavy Leather</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 32–35.</em></p>",
    "properties": [
     {
      "name": "Schutz",
@@ -3075,6 +3310,11 @@
      "name": "Seite (Original)",
      "value": "35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "20",
+     "type_id": 6
     }
    ]
   },
@@ -3089,7 +3329,7 @@
     "tag.ruestung",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>Schutz</th><th>INIT</th><th>Last</th><th>Verfügbarkeit</th></tr><tr><td>5</td><td>-3</td><td>2,0</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Studded Leather</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 32–35.</em></p>",
+   "entry": "<table><tr><th>Schutz</th><th>INIT</th><th>Last</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>5</td><td>-3</td><td>2,0</td><td>gewöhnlich</td><td>40</td></tr></table><p><strong>Originalname:</strong> Studded Leather</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 32–35.</em></p>",
    "properties": [
     {
      "name": "Schutz",
@@ -3120,6 +3360,11 @@
      "name": "Seite (Original)",
      "value": "35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "40",
+     "type_id": 6
     }
    ]
   },
@@ -3134,7 +3379,7 @@
     "tag.ruestung",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>Schutz</th><th>INIT</th><th>Last</th><th>Verfügbarkeit</th></tr><tr><td>7</td><td>-5</td><td>2,5</td><td>gewöhnlich</td></tr></table><p><strong>Originalname:</strong> Chain Mail</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 32–35.</em></p>",
+   "entry": "<table><tr><th>Schutz</th><th>INIT</th><th>Last</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>7</td><td>-5</td><td>2,5</td><td>gewöhnlich</td><td>100</td></tr></table><p><strong>Originalname:</strong> Chain Mail</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 32–35.</em></p>",
    "properties": [
     {
      "name": "Schutz",
@@ -3165,6 +3410,11 @@
      "name": "Seite (Original)",
      "value": "35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "100",
+     "type_id": 6
     }
    ]
   },
@@ -3179,7 +3429,7 @@
     "tag.ruestung",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>Schutz</th><th>INIT</th><th>Last</th><th>Verfügbarkeit</th></tr><tr><td>9</td><td>-7</td><td>3,0</td><td>selten</td></tr></table><p><strong>Originalname:</strong> Steel Scale Mail</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 32–35.</em></p>",
+   "entry": "<table><tr><th>Schutz</th><th>INIT</th><th>Last</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>9</td><td>-7</td><td>3,0</td><td>selten</td><td>200</td></tr></table><p><strong>Originalname:</strong> Steel Scale Mail</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 32–35.</em></p>",
    "properties": [
     {
      "name": "Schutz",
@@ -3210,6 +3460,11 @@
      "name": "Seite (Original)",
      "value": "35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "200",
+     "type_id": 6
     }
    ]
   },
@@ -3224,7 +3479,7 @@
     "tag.schild",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+0</td><td>+0</td><td>+2</td><td>+0</td><td>0,25</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td></tr></table><p>Ein Schild addiert seine INIT-, ATK-, DFN-, DAM- und Lastwerte zu denen der <strong>Einhandwaffe</strong>, mit der er geführt wird.</p><p><strong>Originalname:</strong> Buckler</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 33–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+0</td><td>+0</td><td>+2</td><td>+0</td><td>0,25</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td><td>4</td></tr></table><p>Ein Schild addiert seine INIT-, ATK-, DFN-, DAM- und Lastwerte zu denen der <strong>Einhandwaffe</strong>, mit der er geführt wird.</p><p><strong>Originalname:</strong> Buckler</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 33–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -3270,6 +3525,11 @@
      "name": "Seite (Original)",
      "value": "35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "4",
+     "type_id": 6
     }
    ]
   },
@@ -3284,7 +3544,7 @@
     "tag.schild",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>+0</td><td>+0</td><td>+3</td><td>+0</td><td>0,5</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td></tr></table><p>Ein Schild addiert seine INIT-, ATK-, DFN-, DAM- und Lastwerte zu denen der <strong>Einhandwaffe</strong>, mit der er geführt wird.</p><p><strong>Originalname:</strong> Round Shield</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 33–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>+0</td><td>+0</td><td>+3</td><td>+0</td><td>0,5</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td><td>6</td></tr></table><p>Ein Schild addiert seine INIT-, ATK-, DFN-, DAM- und Lastwerte zu denen der <strong>Einhandwaffe</strong>, mit der er geführt wird.</p><p><strong>Originalname:</strong> Round Shield</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 33–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -3330,6 +3590,11 @@
      "name": "Seite (Original)",
      "value": "35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "6",
+     "type_id": 6
     }
    ]
   },
@@ -3344,7 +3609,7 @@
     "tag.schild",
     "tag.gewoehnlich"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>-1</td><td>-1</td><td>+4</td><td>+0</td><td>2</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td></tr></table><p>Ein Schild addiert seine INIT-, ATK-, DFN-, DAM- und Lastwerte zu denen der <strong>Einhandwaffe</strong>, mit der er geführt wird.</p><p><strong>Originalname:</strong> Kite Shield</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 33–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>-1</td><td>-1</td><td>+4</td><td>+0</td><td>2</td><td>{{ref:ab.einzelwaffe}}</td><td>gewöhnlich</td><td>12</td></tr></table><p>Ein Schild addiert seine INIT-, ATK-, DFN-, DAM- und Lastwerte zu denen der <strong>Einhandwaffe</strong>, mit der er geführt wird.</p><p><strong>Originalname:</strong> Kite Shield</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 33–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -3390,6 +3655,11 @@
      "name": "Seite (Original)",
      "value": "35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "12",
+     "type_id": 6
     }
    ]
   },
@@ -3404,7 +3674,7 @@
     "tag.schild",
     "tag.selten"
    ],
-   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>-2</td><td>-2</td><td>+5</td><td>+0</td><td>3</td><td>{{ref:ab.einzelwaffe}}</td><td>selten</td></tr></table><p>Ein Schild addiert seine INIT-, ATK-, DFN-, DAM- und Lastwerte zu denen der <strong>Einhandwaffe</strong>, mit der er geführt wird.</p><p><strong>Originalname:</strong> Tower Shield</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 33–35.</em></p>",
+   "entry": "<table><tr><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>-2</td><td>-2</td><td>+5</td><td>+0</td><td>3</td><td>{{ref:ab.einzelwaffe}}</td><td>selten</td><td>24</td></tr></table><p>Ein Schild addiert seine INIT-, ATK-, DFN-, DAM- und Lastwerte zu denen der <strong>Einhandwaffe</strong>, mit der er geführt wird.</p><p><strong>Originalname:</strong> Tower Shield</p><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 33–35.</em></p>",
    "properties": [
     {
      "name": "Init-Wert",
@@ -3450,6 +3720,11 @@
      "name": "Seite (Original)",
      "value": "35",
      "type_id": 1
+    },
+    {
+     "name": "Preis (oz)",
+     "value": "24",
+     "type_id": 6
     }
    ]
   },
@@ -3474,7 +3749,7 @@
     "tag.kap1",
     "tag.tabelle"
    ],
-   "entry": "<h3>Waffen</h3><table><tr><th>Waffe</th><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th></tr><tr><td>{{ref:item.w.barb-net}}</td><td>-4</td><td>+0</td><td>+4</td><td>Spezial</td><td>2</td><td>Raufen</td><td>selten</td></tr><tr><td>{{ref:item.w.billhook}}</td><td>+5</td><td>+6</td><td>+1</td><td>+8</td><td>1,5</td><td>Stangenwaffe</td><td>selten</td></tr><tr><td>{{ref:item.w.chair}}</td><td>+2</td><td>+2</td><td>+3</td><td>+1</td><td>–</td><td>Raufen</td><td>–</td></tr><tr><td>{{ref:item.w.compbow}}</td><td>-1</td><td>+1</td><td>–</td><td>+8</td><td>0,5</td><td>Bögen</td><td>selten</td></tr><tr><td>{{ref:item.w.dagger}}</td><td>+2</td><td>+1</td><td>+2</td><td>+3</td><td>0,25</td><td>Einhandwaffe</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.dblaxe}}</td><td>+6</td><td>+5</td><td>+7</td><td>+12</td><td>3</td><td>Großwaffe</td><td>selten</td></tr><tr><td>{{ref:item.w.dwbaxe}}</td><td>+8</td><td>+7</td><td>+8</td><td>+14</td><td>4</td><td>Großwaffe</td><td>selten</td></tr><tr><td>{{ref:item.w.dwbhammer}}</td><td>+8</td><td>+8</td><td>+10</td><td>+14</td><td>3</td><td>Großwaffe</td><td>selten</td></tr><tr><td>{{ref:item.w.dwbsword}}</td><td>+8</td><td>+6</td><td>+10</td><td>+12</td><td>1</td><td>Großwaffe</td><td>selten</td></tr><tr><td>{{ref:item.w.dwwhammer}}</td><td>+6</td><td>+6</td><td>+8</td><td>+10</td><td>2</td><td>Großwaffe</td><td>selten</td></tr><tr><td>{{ref:item.w.dwwsword}}</td><td>+6</td><td>+4</td><td>+6</td><td>+8</td><td>1</td><td>Großwaffe</td><td>selten</td></tr><tr><td>{{ref:item.w.fist}}</td><td>+1</td><td>+0</td><td>+0</td><td>+0</td><td>–</td><td>Raufen</td><td>–</td></tr><tr><td>{{ref:item.w.flagon}}</td><td>-1</td><td>+0</td><td>+0</td><td>+2</td><td>0,25</td><td>Raufen</td><td>–</td></tr><tr><td>{{ref:item.w.flail}}</td><td>+2</td><td>+7</td><td>+1</td><td>+7</td><td>0,5</td><td>Kettenwaffe</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.fbmace}}</td><td>+4</td><td>+4</td><td>+3</td><td>+7</td><td>0,5</td><td>Einhandwaffe</td><td>selten</td></tr><tr><td>{{ref:item.w.gauntlet}}</td><td>+1</td><td>+0</td><td>+1</td><td>+1</td><td>0,25</td><td>Raufen</td><td>selten</td></tr><tr><td>{{ref:item.w.gobaxe}}</td><td>+4</td><td>+2</td><td>+2</td><td>+7</td><td>1</td><td>Einhandwaffe</td><td>selten</td></tr><tr><td>{{ref:item.w.gobclub}}</td><td>+3</td><td>+2</td><td>+3</td><td>+6</td><td>0,5</td><td>Einhandwaffe</td><td>selten</td></tr><tr><td>{{ref:item.w.handaxe}}</td><td>+3</td><td>+1</td><td>+2</td><td>+6</td><td>0,5</td><td>Einhandwaffe</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.hxbow}}</td><td>-10</td><td>+2</td><td>–</td><td>+14</td><td>1</td><td>Bögen</td><td>selten</td></tr><tr><td>{{ref:item.w.lxbow}}</td><td>-6</td><td>+2</td><td>–</td><td>+12</td><td>0,5</td><td>Bögen</td><td>selten</td></tr><tr><td>{{ref:item.w.longbow}}</td><td>-1</td><td>+1</td><td>–</td><td>+10</td><td>1</td><td>Bögen</td><td>selten</td></tr><tr><td>{{ref:item.w.mace}}</td><td>+3</td><td>+2</td><td>+3</td><td>+5</td><td>0,5</td><td>Einhandwaffe</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.mstar}}</td><td>+1</td><td>+5</td><td>+0</td><td>+8</td><td>0,5</td><td>Kettenwaffe</td><td>selten</td></tr><tr><td>{{ref:item.w.net}}</td><td>+0</td><td>+4</td><td>+2</td><td>+0</td><td>0,5</td><td>Kettenwaffe</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.pike}}</td><td>+6</td><td>+4</td><td>+1</td><td>+6</td><td>1,5</td><td>Stangenwaffe</td><td>selten</td></tr><tr><td>{{ref:item.w.polearm}}</td><td>+6</td><td>+3</td><td>+5</td><td>+9</td><td>1,5</td><td>Großwaffe</td><td>selten</td></tr><tr><td>{{ref:item.w.punyknife}}</td><td>+1</td><td>+0</td><td>+1</td><td>+2</td><td>0,15</td><td>Einhandwaffe</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.qstaff}}</td><td>+6</td><td>+4</td><td>+8</td><td>+3</td><td>1</td><td>Großwaffe</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.rock}}</td><td>+4</td><td>+0</td><td>–</td><td>+2</td><td>0</td><td>Wurfwaffe</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.romansword}}</td><td>+3</td><td>+1</td><td>+4</td><td>+4</td><td>0,5</td><td>Einhandwaffe</td><td>selten</td></tr><tr><td>{{ref:item.w.sap}}</td><td>+1</td><td>+0</td><td>+1</td><td>+2</td><td>0,15</td><td>Einhandwaffe</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.sevarm}}</td><td>+1</td><td>+1</td><td>+1</td><td>+1</td><td>–</td><td>Großwaffe</td><td>siehe S. 52</td></tr><tr><td>{{ref:item.w.shortbow}}</td><td>+0</td><td>+0</td><td>–</td><td>+6</td><td>0,5</td><td>Bögen</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.shortspear}}</td><td>+5</td><td>+1</td><td>+2</td><td>+3</td><td>0,5</td><td>Einhandwaffe</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.shortsword}}</td><td>+4</td><td>+2</td><td>+3</td><td>+3</td><td>0,5</td><td>Einhandwaffe</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.sworddag}}</td><td>+6</td><td>+5</td><td>+6</td><td>+5</td><td>0,75</td><td>Zwei Waffen</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.sling}}</td><td>+2</td><td>+2</td><td>–</td><td>+3</td><td>0,1</td><td>Wurfwaffe</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.spearthrown}}</td><td>+0</td><td>+2</td><td>+0</td><td>+6</td><td>1</td><td>Wurfwaffe</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.spearlance}}</td><td>+5</td><td>+6</td><td>+4</td><td>+6</td><td>1</td><td>Stangenwaffe</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.throwaxe}}</td><td>+1</td><td>+1</td><td>+0</td><td>+4</td><td>0,5</td><td>Wurfwaffe</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.throwknife}}</td><td>+1</td><td>+1</td><td>–</td><td>+3</td><td>0,2</td><td>Wurfwaffe</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.twohandaxes}}</td><td>+4</td><td>+5</td><td>+3</td><td>+7</td><td>1</td><td>Zwei Waffen</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.twoswords}}</td><td>+6</td><td>+3</td><td>+5</td><td>+7</td><td>1</td><td>Zwei Waffen</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.vikingaxe}}</td><td>+5</td><td>+3</td><td>+4</td><td>+10</td><td>1,5</td><td>Großwaffe</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.vikingbroad}}</td><td>+5</td><td>+3</td><td>+4</td><td>+6</td><td>1</td><td>Einhandwaffe</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.warmaul}}</td><td>+5</td><td>+2</td><td>+5</td><td>+10</td><td>1,5</td><td>Großwaffe</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.w.whip}}</td><td>+0</td><td>+6</td><td>+0</td><td>+2</td><td>0,5</td><td>Kettenwaffe</td><td>gewöhnlich</td></tr></table><p><em>Chair/Stuhl:</em> Kein Verfügbarkeitseintrag im Original. <em>Fußnoten:</em> siehe Widerhakennetz und Humpen.</p><h3>Rüstungen</h3><table><tr><th>Rüstung</th><th>Schutz</th><th>INIT</th><th>Last</th><th>Verfügbarkeit</th></tr><tr><td>{{ref:item.a.quilted}}</td><td>1</td><td>0</td><td>1,0</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.a.heavyleather}}</td><td>3</td><td>-1</td><td>1,5</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.a.studded}}</td><td>5</td><td>-3</td><td>2,0</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.a.chainmail}}</td><td>7</td><td>-5</td><td>2,5</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.a.steelscale}}</td><td>9</td><td>-7</td><td>3,0</td><td>selten</td></tr></table><h3>Schilde</h3><table><tr><th>Schild</th><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Verfügbarkeit</th></tr><tr><td>{{ref:item.s.buckler}}</td><td>+0</td><td>+0</td><td>+2</td><td>+0</td><td>0,25</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.s.round}}</td><td>+0</td><td>+0</td><td>+3</td><td>+0</td><td>0,5</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.s.kite}}</td><td>-1</td><td>-1</td><td>+4</td><td>+0</td><td>2</td><td>gewöhnlich</td></tr><tr><td>{{ref:item.s.tower}}</td><td>-2</td><td>-2</td><td>+5</td><td>+0</td><td>3</td><td>selten</td></tr></table><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 34–35.</em></p>"
+   "entry": "<h3>Waffen</h3><table><tr><th>Waffe</th><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Fertigkeit</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>{{ref:item.w.barb-net}}</td><td>-4</td><td>+0</td><td>+4</td><td>Spezial</td><td>2</td><td>Raufen</td><td>selten</td><td>10</td></tr><tr><td>{{ref:item.w.billhook}}</td><td>+5</td><td>+6</td><td>+1</td><td>+8</td><td>1,5</td><td>Stangenwaffe</td><td>selten</td><td>8</td></tr><tr><td>{{ref:item.w.chair}}</td><td>+2</td><td>+2</td><td>+3</td><td>+1</td><td>–</td><td>Raufen</td><td>–</td><td>–</td></tr><tr><td>{{ref:item.w.compbow}}</td><td>-1</td><td>+1</td><td>–</td><td>+8</td><td>0,5</td><td>Bögen</td><td>selten</td><td>80</td></tr><tr><td>{{ref:item.w.dagger}}</td><td>+2</td><td>+1</td><td>+2</td><td>+3</td><td>0,25</td><td>Einhandwaffe</td><td>gewöhnlich</td><td>4</td></tr><tr><td>{{ref:item.w.dblaxe}}</td><td>+6</td><td>+5</td><td>+7</td><td>+12</td><td>3</td><td>Großwaffe</td><td>selten</td><td>30</td></tr><tr><td>{{ref:item.w.dwbaxe}}</td><td>+8</td><td>+7</td><td>+8</td><td>+14</td><td>4</td><td>Großwaffe</td><td>selten</td><td>80</td></tr><tr><td>{{ref:item.w.dwbhammer}}</td><td>+8</td><td>+8</td><td>+10</td><td>+14</td><td>3</td><td>Großwaffe</td><td>selten</td><td>120</td></tr><tr><td>{{ref:item.w.dwbsword}}</td><td>+8</td><td>+6</td><td>+10</td><td>+12</td><td>1</td><td>Großwaffe</td><td>selten</td><td>120</td></tr><tr><td>{{ref:item.w.dwwhammer}}</td><td>+6</td><td>+6</td><td>+8</td><td>+10</td><td>2</td><td>Großwaffe</td><td>selten</td><td>50</td></tr><tr><td>{{ref:item.w.dwwsword}}</td><td>+6</td><td>+4</td><td>+6</td><td>+8</td><td>1</td><td>Großwaffe</td><td>selten</td><td>40</td></tr><tr><td>{{ref:item.w.fist}}</td><td>+1</td><td>+0</td><td>+0</td><td>+0</td><td>–</td><td>Raufen</td><td>–</td><td>–</td></tr><tr><td>{{ref:item.w.flagon}}</td><td>-1</td><td>+0</td><td>+0</td><td>+2</td><td>0,25</td><td>Raufen</td><td>–</td><td>–</td></tr><tr><td>{{ref:item.w.flail}}</td><td>+2</td><td>+7</td><td>+1</td><td>+7</td><td>0,5</td><td>Kettenwaffe</td><td>gewöhnlich</td><td>10</td></tr><tr><td>{{ref:item.w.fbmace}}</td><td>+4</td><td>+4</td><td>+3</td><td>+7</td><td>0,5</td><td>Einhandwaffe</td><td>selten</td><td>30</td></tr><tr><td>{{ref:item.w.gauntlet}}</td><td>+1</td><td>+0</td><td>+1</td><td>+1</td><td>0,25</td><td>Raufen</td><td>selten</td><td>20</td></tr><tr><td>{{ref:item.w.gobaxe}}</td><td>+4</td><td>+2</td><td>+2</td><td>+7</td><td>1</td><td>Einhandwaffe</td><td>selten</td><td>8</td></tr><tr><td>{{ref:item.w.gobclub}}</td><td>+3</td><td>+2</td><td>+3</td><td>+6</td><td>0,5</td><td>Einhandwaffe</td><td>selten</td><td>4</td></tr><tr><td>{{ref:item.w.handaxe}}</td><td>+3</td><td>+1</td><td>+2</td><td>+6</td><td>0,5</td><td>Einhandwaffe</td><td>gewöhnlich</td><td>8</td></tr><tr><td>{{ref:item.w.hxbow}}</td><td>-10</td><td>+2</td><td>–</td><td>+14</td><td>1</td><td>Bögen</td><td>selten</td><td>120</td></tr><tr><td>{{ref:item.w.lxbow}}</td><td>-6</td><td>+2</td><td>–</td><td>+12</td><td>0,5</td><td>Bögen</td><td>selten</td><td>60</td></tr><tr><td>{{ref:item.w.longbow}}</td><td>-1</td><td>+1</td><td>–</td><td>+10</td><td>1</td><td>Bögen</td><td>selten</td><td>30</td></tr><tr><td>{{ref:item.w.mace}}</td><td>+3</td><td>+2</td><td>+3</td><td>+5</td><td>0,5</td><td>Einhandwaffe</td><td>gewöhnlich</td><td>10</td></tr><tr><td>{{ref:item.w.mstar}}</td><td>+1</td><td>+5</td><td>+0</td><td>+8</td><td>0,5</td><td>Kettenwaffe</td><td>selten</td><td>20</td></tr><tr><td>{{ref:item.w.net}}</td><td>+0</td><td>+4</td><td>+2</td><td>+0</td><td>0,5</td><td>Kettenwaffe</td><td>gewöhnlich</td><td>4</td></tr><tr><td>{{ref:item.w.pike}}</td><td>+6</td><td>+4</td><td>+1</td><td>+6</td><td>1,5</td><td>Stangenwaffe</td><td>selten</td><td>7</td></tr><tr><td>{{ref:item.w.polearm}}</td><td>+6</td><td>+3</td><td>+5</td><td>+9</td><td>1,5</td><td>Großwaffe</td><td>selten</td><td>15</td></tr><tr><td>{{ref:item.w.punyknife}}</td><td>+1</td><td>+0</td><td>+1</td><td>+2</td><td>0,15</td><td>Einhandwaffe</td><td>gewöhnlich</td><td>1</td></tr><tr><td>{{ref:item.w.qstaff}}</td><td>+6</td><td>+4</td><td>+8</td><td>+3</td><td>1</td><td>Großwaffe</td><td>gewöhnlich</td><td>2</td></tr><tr><td>{{ref:item.w.rock}}</td><td>+4</td><td>+0</td><td>–</td><td>+2</td><td>0</td><td>Wurfwaffe</td><td>gewöhnlich</td><td>0</td></tr><tr><td>{{ref:item.w.romansword}}</td><td>+3</td><td>+1</td><td>+4</td><td>+4</td><td>0,5</td><td>Einhandwaffe</td><td>selten</td><td>40</td></tr><tr><td>{{ref:item.w.sap}}</td><td>+1</td><td>+0</td><td>+1</td><td>+2</td><td>0,15</td><td>Einhandwaffe</td><td>gewöhnlich</td><td>2</td></tr><tr><td>{{ref:item.w.sevarm}}</td><td>+1</td><td>+1</td><td>+1</td><td>+1</td><td>–</td><td>Großwaffe</td><td>siehe S. 52</td><td>–</td></tr><tr><td>{{ref:item.w.shortbow}}</td><td>+0</td><td>+0</td><td>–</td><td>+6</td><td>0,5</td><td>Bögen</td><td>gewöhnlich</td><td>10</td></tr><tr><td>{{ref:item.w.shortspear}}</td><td>+5</td><td>+1</td><td>+2</td><td>+3</td><td>0,5</td><td>Einhandwaffe</td><td>gewöhnlich</td><td>3</td></tr><tr><td>{{ref:item.w.shortsword}}</td><td>+4</td><td>+2</td><td>+3</td><td>+3</td><td>0,5</td><td>Einhandwaffe</td><td>gewöhnlich</td><td>30</td></tr><tr><td>{{ref:item.w.sworddag}}</td><td>+6</td><td>+5</td><td>+6</td><td>+5</td><td>0,75</td><td>Zwei Waffen</td><td>gewöhnlich</td><td>34</td></tr><tr><td>{{ref:item.w.sling}}</td><td>+2</td><td>+2</td><td>–</td><td>+3</td><td>0,1</td><td>Wurfwaffe</td><td>gewöhnlich</td><td>2</td></tr><tr><td>{{ref:item.w.spearthrown}}</td><td>+0</td><td>+2</td><td>+0</td><td>+6</td><td>1</td><td>Wurfwaffe</td><td>gewöhnlich</td><td>5</td></tr><tr><td>{{ref:item.w.spearlance}}</td><td>+5</td><td>+6</td><td>+4</td><td>+6</td><td>1</td><td>Stangenwaffe</td><td>gewöhnlich</td><td>5</td></tr><tr><td>{{ref:item.w.throwaxe}}</td><td>+1</td><td>+1</td><td>+0</td><td>+4</td><td>0,5</td><td>Wurfwaffe</td><td>gewöhnlich</td><td>6</td></tr><tr><td>{{ref:item.w.throwknife}}</td><td>+1</td><td>+1</td><td>–</td><td>+3</td><td>0,2</td><td>Wurfwaffe</td><td>gewöhnlich</td><td>2</td></tr><tr><td>{{ref:item.w.twohandaxes}}</td><td>+4</td><td>+5</td><td>+3</td><td>+7</td><td>1</td><td>Zwei Waffen</td><td>gewöhnlich</td><td>16</td></tr><tr><td>{{ref:item.w.twoswords}}</td><td>+6</td><td>+3</td><td>+5</td><td>+7</td><td>1</td><td>Zwei Waffen</td><td>gewöhnlich</td><td>60</td></tr><tr><td>{{ref:item.w.vikingaxe}}</td><td>+5</td><td>+3</td><td>+4</td><td>+10</td><td>1,5</td><td>Großwaffe</td><td>gewöhnlich</td><td>15</td></tr><tr><td>{{ref:item.w.vikingbroad}}</td><td>+5</td><td>+3</td><td>+4</td><td>+6</td><td>1</td><td>Einhandwaffe</td><td>gewöhnlich</td><td>50</td></tr><tr><td>{{ref:item.w.warmaul}}</td><td>+5</td><td>+2</td><td>+5</td><td>+10</td><td>1,5</td><td>Großwaffe</td><td>gewöhnlich</td><td>15</td></tr><tr><td>{{ref:item.w.whip}}</td><td>+0</td><td>+6</td><td>+0</td><td>+2</td><td>0,5</td><td>Kettenwaffe</td><td>gewöhnlich</td><td>3</td></tr></table><p><em>Chair/Stuhl:</em> Kein Verfügbarkeitseintrag im Original. <em>Fußnoten:</em> siehe Widerhakennetz und Humpen.</p><h3>Rüstungen</h3><table><tr><th>Rüstung</th><th>Schutz</th><th>INIT</th><th>Last</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>{{ref:item.a.quilted}}</td><td>1</td><td>0</td><td>1,0</td><td>gewöhnlich</td><td>6</td></tr><tr><td>{{ref:item.a.heavyleather}}</td><td>3</td><td>-1</td><td>1,5</td><td>gewöhnlich</td><td>20</td></tr><tr><td>{{ref:item.a.studded}}</td><td>5</td><td>-3</td><td>2,0</td><td>gewöhnlich</td><td>40</td></tr><tr><td>{{ref:item.a.chainmail}}</td><td>7</td><td>-5</td><td>2,5</td><td>gewöhnlich</td><td>100</td></tr><tr><td>{{ref:item.a.steelscale}}</td><td>9</td><td>-7</td><td>3,0</td><td>selten</td><td>200</td></tr></table><h3>Schilde</h3><table><tr><th>Schild</th><th>INIT</th><th>ATK</th><th>DFN</th><th>DAM</th><th>Last</th><th>Verfügbarkeit</th><th>Preis (oz)</th></tr><tr><td>{{ref:item.s.buckler}}</td><td>+0</td><td>+0</td><td>+2</td><td>+0</td><td>0,25</td><td>gewöhnlich</td><td>4</td></tr><tr><td>{{ref:item.s.round}}</td><td>+0</td><td>+0</td><td>+3</td><td>+0</td><td>0,5</td><td>gewöhnlich</td><td>6</td></tr><tr><td>{{ref:item.s.kite}}</td><td>-1</td><td>-1</td><td>+4</td><td>+0</td><td>2</td><td>gewöhnlich</td><td>12</td></tr><tr><td>{{ref:item.s.tower}}</td><td>-2</td><td>-2</td><td>+5</td><td>+0</td><td>3</td><td>selten</td><td>24</td></tr></table><p><em>Quelle: Rune RPG, Kapitel 1, Original S. 34–35.</em></p>"
   }
  ]
 }

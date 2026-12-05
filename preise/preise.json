@@ -1,0 +1,287 @@
+{
+ "Taschenfeitel": {
+  "preis_buch": 1,
+  "saga_min": 1,
+  "saga_max": 1
+ },
+ "Totschläger": {
+  "preis_buch": 1,
+  "saga_min": 1,
+  "saga_max": 2
+ },
+ "Stein": {
+  "preis_buch": 0,
+  "saga_min": 0,
+  "saga_max": 0
+ },
+ "Schleuder": {
+  "preis_buch": 1,
+  "saga_min": 1,
+  "saga_max": 2
+ },
+ "Dolch": {
+  "preis_buch": 2,
+  "saga_min": 2,
+  "saga_max": 4
+ },
+ "Wurfmesser": {
+  "preis_buch": 2,
+  "saga_min": 1,
+  "saga_max": 2
+ },
+ "Kurzspeer": {
+  "preis_buch": 1,
+  "saga_min": 2,
+  "saga_max": 3
+ },
+ "Speer/Lanze": {
+  "preis_buch": 2,
+  "saga_min": 3,
+  "saga_max": 5
+ },
+ "Speer (geworfen)": {
+  "preis_buch": 2,
+  "saga_min": 3,
+  "saga_max": 5
+ },
+ "Kampfstab": {
+  "preis_buch": 1,
+  "saga_min": 1,
+  "saga_max": 2
+ },
+ "Netz": {
+  "preis_buch": 2,
+  "saga_min": 2,
+  "saga_max": 4
+ },
+ "Peitsche": {
+  "preis_buch": 1,
+  "saga_min": 1,
+  "saga_max": 3
+ },
+ "Handaxt": {
+  "preis_buch": 2,
+  "saga_min": 4,
+  "saga_max": 8
+ },
+ "Wurfaxt": {
+  "preis_buch": 2,
+  "saga_min": 3,
+  "saga_max": 6
+ },
+ "Streitkolben": {
+  "preis_buch": 3,
+  "saga_min": 5,
+  "saga_max": 10
+ },
+ "Flegel (zweihändig)": {
+  "preis_buch": 3,
+  "saga_min": 5,
+  "saga_max": 10
+ },
+ "Kurzschwert": {
+  "preis_buch": 4,
+  "saga_min": 15,
+  "saga_max": 30
+ },
+ "Kurzbogen": {
+  "preis_buch": 3,
+  "saga_min": 5,
+  "saga_max": 10
+ },
+ "Wikingeraxt": {
+  "preis_buch": 4,
+  "saga_min": 8,
+  "saga_max": 15
+ },
+ "Kriegshammer": {
+  "preis_buch": 4,
+  "saga_min": 8,
+  "saga_max": 15
+ },
+ "Wikinger-Breitschwert": {
+  "preis_buch": 4,
+  "saga_min": 25,
+  "saga_max": 50
+ },
+ "Widerhakennetz": {
+  "preis_buch": 6,
+  "saga_min": 5,
+  "saga_max": 10
+ },
+ "Hippe": {
+  "preis_buch": 6,
+  "saga_min": 5,
+  "saga_max": 8
+ },
+ "Pike": {
+  "preis_buch": 6,
+  "saga_min": 4,
+  "saga_max": 7
+ },
+ "Panzerhandschuh": {
+  "preis_buch": 6,
+  "saga_min": 10,
+  "saga_max": 20
+ },
+ "Goblinaxt": {
+  "preis_buch": 5,
+  "saga_min": 4,
+  "saga_max": 8
+ },
+ "Goblin-Stachelkeule": {
+  "preis_buch": 5,
+  "saga_min": 2,
+  "saga_max": 4
+ },
+ "Zwergen-Arbeitsschwert": {
+  "preis_buch": 8,
+  "saga_min": 20,
+  "saga_max": 40
+ },
+ "Zwergen-Arbeitshammer": {
+  "preis_buch": 10,
+  "saga_min": 25,
+  "saga_max": 50
+ },
+ "Vierklingen-Streitkolben": {
+  "preis_buch": 8,
+  "saga_min": 15,
+  "saga_max": 30
+ },
+ "Morgenstern (zweihändig)": {
+  "preis_buch": 8,
+  "saga_min": 10,
+  "saga_max": 20
+ },
+ "Langbogen": {
+  "preis_buch": 8,
+  "saga_min": 15,
+  "saga_max": 30
+ },
+ "Hellebarde": {
+  "preis_buch": 10,
+  "saga_min": 8,
+  "saga_max": 15
+ },
+ "Römisches Schwert": {
+  "preis_buch": 10,
+  "saga_min": 20,
+  "saga_max": 40
+ },
+ "Doppelaxt": {
+  "preis_buch": 12,
+  "saga_min": 15,
+  "saga_max": 30
+ },
+ "Leichte Armbrust": {
+  "preis_buch": 14,
+  "saga_min": 30,
+  "saga_max": 60
+ },
+ "Kompositbogen": {
+  "preis_buch": 15,
+  "saga_min": 40,
+  "saga_max": 80
+ },
+ "Zwergen-Streitaxt": {
+  "preis_buch": 20,
+  "saga_min": 40,
+  "saga_max": 80
+ },
+ "Zwergen-Kriegshammer": {
+  "preis_buch": 20,
+  "saga_min": 60,
+  "saga_max": 120
+ },
+ "Zwergen-Kampfschwert": {
+  "preis_buch": 20,
+  "saga_min": 60,
+  "saga_max": 120
+ },
+ "Schwere Armbrust": {
+  "preis_buch": 20,
+  "saga_min": 60,
+  "saga_max": 120
+ },
+ "Stuhl": {
+  "preis_buch": null,
+  "saga_min": null,
+  "saga_max": null
+ },
+ "Humpen": {
+  "preis_buch": null,
+  "saga_min": null,
+  "saga_max": null
+ },
+ "Faust/Tritt": {
+  "preis_buch": null,
+  "saga_min": null,
+  "saga_max": null
+ },
+ "Abgetrennter Arm": {
+  "preis_buch": null,
+  "saga_min": null,
+  "saga_max": null
+ },
+ "Kurzschwert und Dolch": {
+  "preis_buch": 6,
+  "saga_min": 17,
+  "saga_max": 34
+ },
+ "Zwei Handäxte": {
+  "preis_buch": 4,
+  "saga_min": 8,
+  "saga_max": 16
+ },
+ "Zwei Kurzschwerter": {
+  "preis_buch": 8,
+  "saga_min": 30,
+  "saga_max": 60
+ },
+ "Fellrüstung": {
+  "preis_buch": 1,
+  "saga_min": 3,
+  "saga_max": 6
+ },
+ "Lederrüstung": {
+  "preis_buch": 2,
+  "saga_min": 10,
+  "saga_max": 20
+ },
+ "Beschlagene Lederrüstung": {
+  "preis_buch": 3,
+  "saga_min": 20,
+  "saga_max": 40
+ },
+ "Kettenhemd": {
+  "preis_buch": 4,
+  "saga_min": 50,
+  "saga_max": 100
+ },
+ "Schuppenpanzer": {
+  "preis_buch": 20,
+  "saga_min": 100,
+  "saga_max": 200
+ },
+ "Buckler": {
+  "preis_buch": 1,
+  "saga_min": 2,
+  "saga_max": 4
+ },
+ "Rundschild": {
+  "preis_buch": 2,
+  "saga_min": 3,
+  "saga_max": 6
+ },
+ "Kiteschild": {
+  "preis_buch": 3,
+  "saga_min": 6,
+  "saga_max": 12
+ },
+ "Turmschild": {
+  "preis_buch": 8,
+  "saga_min": 12,
+  "saga_max": 24
+ }
+}
